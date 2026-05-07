@@ -1,0 +1,11 @@
+[
+    {
+        "Name": "libexpat",
+        "License": "MIT",
+        "License File": "COPYING",
+        "Version Number": "69d6c054c1bd5258c2a13405a7f5628c72c177c2",
+        "Owner": "huamengzheng@huawei.com",
+        "Upstream URL": "https://chromium.googlesource.com/external/github.com/libexpat/libexpat.git@69d6c054c1bd5258c2a13405a7f5628c72c177c2",
+        "Description": "第三方软件libexpat，C语言轻量级XML解析库"
+    }
+]
